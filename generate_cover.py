@@ -134,7 +134,7 @@ svg_content = f"""<svg width="100%" height="100%" viewBox="0 0 900 860" fill="no
     </clipPath>
 
     <clipPath id="typewriterRight1">
-      <rect x="-300" y="-20" width="0" height="110">
+      <rect x="-300" y="-20" width="0" height="120">
         <animate attributeName="width" from="0" to="320" dur="0.9s" begin="1.0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/>
       </rect>
     </clipPath>
@@ -212,16 +212,16 @@ svg_content = f"""<svg width="100%" height="100%" viewBox="0 0 900 860" fill="no
         <line x1="0" y1="52" x2="190" y2="52" stroke="#292524" stroke-width="0.8"/>
       </g>
 
-      <!-- Section 2: CURRENT ROLE -->
+      <!-- Section 2: FIELD OF INTERESTS -->
       <g transform="translate(0, 72)" clip-path="url(#typewriterLeft2)">
-        <text class="category">CURRENT ROLE</text>
-        <text y="22" class="article-title">Junior AI <tspan class="article-title-italic">Engineer</tspan></text>
-        <text y="39" class="article-sub">@WalletConnect</text>
-        <line x1="0" y1="52" x2="190" y2="52" stroke="#292524" stroke-width="0.8"/>
+        <text class="category">FIELD OF INTERESTS</text>
+        <text y="22" class="article-title">AI/ML, <tspan class="article-title-italic">Fullstack</tspan></text>
+        <text y="42" class="article-title">Development &amp; <tspan class="article-title-italic">Research</tspan></text>
+        <line x1="0" y1="56" x2="190" y2="56" stroke="#292524" stroke-width="0.8"/>
       </g>
 
       <!-- Section 3: RECOGNITION & IMPACT -->
-      <g transform="translate(0, 154)" clip-path="url(#typewriterLeft3)">
+      <g transform="translate(0, 158)" clip-path="url(#typewriterLeft3)">
         <text class="category">RECOGNITION &amp; IMPACT</text>
         
         <circle cx="4" cy="18" r="2.5" fill="#D97706"/>
@@ -246,13 +246,14 @@ svg_content = f"""<svg width="100%" height="100%" viewBox="0 0 900 860" fill="no
       <g transform="translate(0, 0)" clip-path="url(#typewriterRight1)">
         <text class="category">PREVIOUS INTERNSHIPS</text>
         <text y="22" class="article-title">Previously <tspan class="article-title-italic">Interned</tspan></text>
-        <text y="39" class="article-sub">AariyaTech Corp. Pvt. Ltd.</text>
-        <text y="53" class="article-sub">&amp; Infosys Springboard</text>
-        <line x1="-200" y1="66" x2="0" y2="66" stroke="#292524" stroke-width="0.8"/>
+        <text y="39" class="article-sub">Junior AI Engineer @ WalletConnect</text>
+        <text y="53" class="article-sub">AariyaTech Corp. Pvt. Ltd.</text>
+        <text y="67" class="article-sub">&amp; Infosys Springboard</text>
+        <line x1="-200" y1="80" x2="0" y2="80" stroke="#292524" stroke-width="0.8"/>
       </g>
 
       <!-- Section 2: EDITORIAL PROFILE -->
-      <g transform="translate(0, 86)" clip-path="url(#typewriterRight2)">
+      <g transform="translate(0, 100)" clip-path="url(#typewriterRight2)">
         <text class="category">EDITORIAL PROFILE</text>
         <text y="22" class="article-title">The Engineer Building</text>
         <text y="42" class="article-title"><tspan class="article-title-italic">Intelligent</tspan> Systems</text>
@@ -261,7 +262,7 @@ svg_content = f"""<svg width="100%" height="100%" viewBox="0 0 900 860" fill="no
       </g>
 
       <!-- Section 3: BARCODE & ISSUE DETAILS -->
-      <g transform="translate(0, 186)" clip-path="url(#typewriterRight3)">
+      <g transform="translate(0, 200)" clip-path="url(#typewriterRight3)">
         <text class="category">ISSUE &amp; VERIFICATION</text>
         <g transform="translate(-120, 16)">
           <g fill="#3E3835">
