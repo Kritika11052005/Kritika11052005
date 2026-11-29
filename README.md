@@ -25,14 +25,29 @@
 <table>
   <tr>
     <td width="100%" style="padding: 16px; background-color: #0d1117;">
-      <h3>🌿 1. TaxaMoE: Taxa-Conditional Mixture of Experts for Multi-Taxa Passive Acoustic Monitoring</h3>
-      <p><b>Venue:</b> <img src="https://img.shields.io/badge/CLEF%202026-Accepted-10b981?style=flat-square" /> <i>CLEF 2026 Working Notes (CEUR-WS Proceedings) — BirdCLEF+ 2026</i></p>
+      <h3>🧬 1. ADAPT-BIO: A Biologically Inspired Adaptive Sparse Attention Framework for Efficient Transformers</h3>
+      <p><b>Venue:</b> <img src="https://img.shields.io/badge/IEEE%20Access-Accepted%20(2026)-00629B?style=flat-square&logo=ieee&logoColor=white" /> <i>IEEE Access (Open Access Journal)</i></p>
+      <ul>
+        <li><b>Key Architectural Contribution:</b> Formulated sparse attention learning as a continuous adaptive optimization process integrating <b>Self-Organizing Mask Anticipation (SOMA)</b>, slime mold-inspired movement accumulation, EMA-based continuous learning, octopus RNA-inspired periodic mask refinement, and starling-inspired topological neighborhood constraints.</li>
+        <li><b>Empirical Evaluation:</b> Maintained <b>94.5% attention sparsity</b> (<code>k=7</code>) across <b>WikiText-2</b> and <b>WikiText-103</b> (BERT &amp; GPT-2 tokenizers), achieving <b>18.3×</b> (<code>T=128</code>) and <b>73.1×</b> (<code>T=512</code>) nominal sparse-stage attention FLOPs reduction with perplexity within ~2.4% of dense attention at <code>T=512</code>.</li>
+      </ul>
+      <p>
+        <a href="https://ieeexplore.ieee.org/document/11753568"><img src="https://img.shields.io/badge/📄%20Read%20Open%20Access%20Paper-00629B?style=flat-square&logo=ieee&logoColor=white" /></a>
+        &nbsp;
+        <a href="https://github.com/Kritika11052005/adapt-bio"><img src="https://img.shields.io/badge/💻%20ADAPT--BIO%20Codebase-0d1117?style=flat-square&logo=github&logoColor=white" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" style="padding: 16px; background-color: #0d1117;">
+      <h3>🌿 2. TaxaMoE: Taxa-Conditional Mixture of Experts for Multi-Taxa Passive Acoustic Monitoring in the Pantanal Wetlands</h3>
+      <p><b>Venue:</b> <img src="https://img.shields.io/badge/CLEF%202026-Published%20(2026)-10b981?style=flat-square" /> <i>CLEF 2026 Working Notes (CEUR-WS Vol. 4283) — BirdCLEF+ 2026</i></p>
       <ul>
         <li><b>Key Architectural Contribution:</b> Proposed a novel Mixture of Experts paradigm incorporating <code>CrossTaxaContrastiveAdapter</code> paired with probabilistic taxa-conditioned routing over Perch v2 embeddings across <b>5 biological taxa (234 species)</b> in the Pantanal Wetlands.</li>
         <li><b>Benchmark Results:</b> Achieved <b>0.94512 Public ROC-AUC</b> and <b>0.93957 Private ROC-AUC</b> (<b>Rank 1558 / 4,091</b> global solo competitive standing).</li>
       </ul>
       <p>
-        <a href="https://clef-staging.pages.dev/paper324.pdf"><img src="https://img.shields.io/badge/📄%20Read%20Paper%20PDF-3B82F6?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
+        <a href="https://ceur-ws.org/Vol-4283/paper324.pdf"><img src="https://img.shields.io/badge/📄%20Read%20Paper%20PDF-3B82F6?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
         &nbsp;
         <a href="https://github.com/Kritika11052005/WildEcho"><img src="https://img.shields.io/badge/💻%20WildEcho%20Codebase-0d1117?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
@@ -40,7 +55,7 @@
   </tr>
   <tr>
     <td width="100%" style="padding: 16px; background-color: #0d1117;">
-      <h3>🔗 2. Blockchain in Public Distribution System</h3>
+      <h3>🔗 3. Blockchain in Public Distribution System</h3>
       <p><b>Venue:</b> <img src="https://img.shields.io/badge/Springer%20Nature-Published%20(2025)-a855f7?style=flat-square&logo=springer" /> <i>ICT4SD 2025 (Chapter 34, ISBN: 978-3-032-06665-7)</i></p>
       <ul>
         <li><b>Key Architectural Contribution:</b> Designed a consortium <b>Hyperledger Fabric</b> blockchain coupled with AI-driven biometric/beneficiary verification for tamper-proof, transparent grain supply-chain allocation.</li>
@@ -355,7 +370,7 @@ Whether you want to discuss AI research, open-source projects, full-stack system
 
 <br>
 
-<a href="https://drive.google.com/file/d/1Zyg6o_byTdbc32sMzf4QrotS_XzP-ycz/view?usp=sharing">
+<a href="https://drive.google.com/file/d/1TyJoNsJflYvdHZhoUNjesqj4la6S03H7/view?usp=drive_link">
   <img src="https://img.shields.io/badge/📄%20Download%20%2F%20View%20Resume-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=174EA6" height="38" />
 </a>
 
