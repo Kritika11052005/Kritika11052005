@@ -129,11 +129,13 @@
     </td>
     <td>
       <h4>WalletConnect &nbsp;·&nbsp; <code>Junior AI Engineer</code></h4>
-      <p><i>Aug 2026 – Present | Remote</i></p>
+      <p><i>Aug 2026 – Oct 2026 | Remote</i></p>
       <ul>
-        <li>Building and deploying <b>AI agents and AI-driven features</b> to automate and enhance internal workplace tooling at WalletConnect, improving team efficiency.</li>
+        <li>Migrated onboarding automation into <b>wc-agent</b>, the internal Slack AI agent on <b>Cloudflare Workers</b>.</li>
+        <li>Built a daily <b>Drata</b> checker verifying new joiners’ security controls, with auto-alerts to IT in <b>Slack</b>.</li>
+        <li>Shipped an AI triage pipeline posting <b>HubSpot</b> security reports to Slack with <b>Claude-generated verdicts</b>.</li>
       </ul>
-      <p><b>Stack:</b> <code>AI Agents</code> <code>AI Engineering</code> <code>Tooling Automation</code> <code>Python</code> <code>TypeScript</code></p>
+      <p><b>Stack:</b> <code>Cloudflare Workers</code> <code>Claude</code> <code>Slack API</code> <code>Drata</code> <code>HubSpot</code> <code>TypeScript</code> <code>AI Agents</code></p>
     </td>
   </tr>
   <tr>
