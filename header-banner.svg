@@ -242,8 +242,8 @@
         <text class="category">PREVIOUS INTERNSHIPS</text>
         <text y="22" class="article-title">Previously <tspan class="article-title-italic">Interned</tspan></text>
         <text y="39" class="article-sub">Junior AI Engineer @ WalletConnect</text>
-        <text y="53" class="article-sub">AariyaTech Corp. Pvt. Ltd.</text>
-        <text y="67" class="article-sub">&amp; Infosys Springboard</text>
+        <text y="53" class="article-sub">MERN/Next.js Intern @ AariyaTech Corp. Pvt. Ltd.</text>
+        <text y="67" class="article-sub">AI Intern @ Infosys Springboard</text>
         <line x1="-200" y1="80" x2="0" y2="80" stroke="#292524" stroke-width="0.8"/>
       </g>
 
